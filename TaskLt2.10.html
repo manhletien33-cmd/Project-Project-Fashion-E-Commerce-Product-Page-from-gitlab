@@ -1,0 +1,400 @@
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Fashion E-commerce Product Page</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#e9eff2;
+    }
+
+    /* =========================
+        MAIN CONTAINER
+    ========================== */
+
+    #flex-container{
+      width:100%;
+      height:100vh;
+
+      display:flex;
+
+      padding:0;
+      margin:0;
+
+      background:#f5f5f5;
+    }
+
+    /* =========================
+        LEFT CONTENT
+    ========================== */
+
+    .left-content{
+      flex:50%;
+
+      display:flex;
+
+      gap:4px;
+
+      padding:20px;
+    }
+
+    /* BIG IMAGE */
+
+    .main-image{
+      flex:2;
+    }
+
+    .main-image img{
+      width:100%;
+      height:100%;
+
+      object-fit:cover;
+    }
+
+    /* SMALL IMAGES */
+
+    .sub-images{
+      flex:1;
+
+      display:flex;
+      flex-direction:column;
+
+      gap:4px;
+    }
+
+    .sub-images img{
+      width:100%;
+      height:25%;
+
+      object-fit:cover;
+    }
+
+    /* =========================
+        RIGHT CONTENT
+    ========================== */
+
+    .right-content{
+      flex:50%;
+
+      background:#f8f8f8;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .product-box{
+      width:70%;
+
+      text-align:center;
+    }
+
+    /* =========================
+        TOP BAR
+    ========================== */
+
+    .top-bar{
+      display:flex;
+
+      justify-content:flex-end;
+      align-items:center;
+
+      gap:15px;
+
+      margin-bottom:80px;
+
+      font-size:14px;
+    }
+
+    .cart-image{
+      width:25px;
+      height:25px;
+
+      object-fit:contain;
+
+      cursor:pointer;
+    }
+
+    /* =========================
+        PRODUCT INFO
+    ========================== */
+
+    .product-title{
+      font-size:32px;
+      font-weight:300;
+
+      letter-spacing:1px;
+
+      margin-bottom:10px;
+    }
+
+    .price{
+      font-size:22px;
+
+      margin-bottom:25px;
+    }
+
+    .product-color{
+      font-size:14px;
+
+      color:#828282;
+
+      margin-bottom:30px;
+    }
+
+    .description{
+      font-size:14px;
+
+      line-height:18px;
+
+      color:#666;
+
+      margin-bottom:35px;
+    }
+
+    /* =========================
+        SIZE BOX
+    ========================== */
+
+    .size-container{
+      display:flex;
+
+      justify-content:center;
+
+      gap:3px;
+
+      margin-bottom:10px;
+    }
+
+    .size-box{
+      width:42px;
+      height:42px;
+
+      border:1px solid black;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      font-size:14px;
+
+      cursor:pointer;
+    }
+
+    .size-guide{
+      font-size:12px;
+
+      text-decoration:underline;
+
+      margin-bottom:40px;
+
+      cursor:pointer;
+    }
+
+    /* =========================
+        BUTTON
+    ========================== */
+
+    .add-btn{
+      background:black;
+      color:white;
+
+      border:none;
+
+      font-size:18px;
+
+      padding:22px 115px;
+
+      cursor:pointer;
+
+      margin-bottom:25px;
+    }
+
+    /* =========================
+        BOTTOM TEXT
+    ========================== */
+
+    .bottom-links{
+      font-size:12px;
+
+      line-height:15px;
+
+      color:#666;
+    }
+
+    /* =========================
+        RESPONSIVE
+    ========================== */
+
+    @media(max-width:900px){
+
+      #flex-container{
+        flex-direction:column;
+
+        height:auto;
+      }
+
+      .product-box{
+        width:90%;
+
+        padding:40px 0;
+      }
+
+      .add-btn{
+        padding:18px 60px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+        MAIN CONTAINER
+  ========================== -->
+
+  <div id="flex-container">
+
+    <!-- =========================
+          LEFT CONTENT
+    ========================== -->
+
+    <div class="left-content">
+
+      <!-- BIG IMAGE -->
+      <div class="main-image">
+
+        <img
+          src="image1.png"
+          alt="fashion"
+        >
+
+      </div>
+
+      <!-- SMALL IMAGES -->
+      <div class="sub-images">
+
+        <img
+          src="image2.png"
+          alt=""
+        >
+
+        <img
+          src="image3.png"
+          alt=""
+        >
+
+        <img
+          src="image4.png"
+          alt=""
+        >
+
+        <img
+          src="image5.png"
+          alt=""
+        >
+
+      </div>
+
+    </div>
+
+    <!-- =========================
+          RIGHT CONTENT
+    ========================== -->
+
+    <div class="right-content">
+
+      <div class="product-box">
+
+        <!-- TOP BAR -->
+        <div class="top-bar">
+
+          <span>BEGIN SESSION</span>
+
+          <!-- CART IMAGE -->
+          <img
+            class="cart-image"
+            src="card.png"
+            alt="card"
+          >
+
+        </div>
+
+        <!-- PRODUCT TITLE -->
+        <h1 class="product-title">
+          TRACK BUTTONS
+        </h1>
+
+        <!-- PRICE -->
+        <div class="price">
+          $199,99
+        </div>
+
+        <!-- PRODUCT COLOR -->
+        <div class="product-color">
+          IVORY WHITE | 7272/337
+        </div>
+
+        <!-- DESCRIPTION -->
+        <p class="description">
+
+          We work with our suppliers, workers, unions and
+          international bodies to develop a supply chain
+          where human rights are promoted and respected,
+          contributing to the United Nations Sustainable
+          Development Goals.
+
+        </p>
+
+        <!-- SIZE -->
+        <div class="size-container">
+
+          <div class="size-box">EP</div>
+
+          <div class="size-box">P</div>
+
+          <div class="size-box">M</div>
+
+          <div class="size-box">G</div>
+
+          <div class="size-box">EG</div>
+
+        </div>
+
+        <!-- SIZE GUIDE -->
+        <div class="size-guide">
+          SIZE GUIDE
+        </div>
+
+        <!-- BUTTON -->
+        <button class="add-btn">
+          ADD TO BAG
+        </button>
+
+        <!-- BOTTOM LINKS -->
+        <div class="bottom-links">
+
+          <div>ADD TO FAVORITES</div>
+
+          <div>CALCULATE SHIPPING AND DELIVERY</div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
